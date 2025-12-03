@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GYM FREAK • Fitness & Training</title>
+  <meta name="description" content="GYM FREAK — Premium gym offering classes, personal training, schedules, membership plans and contact info.">
+  <link rel="icon" href="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.justdial.com%2FPatna%2FThe-Fitness-Freak-Above-Hdfc-Bank-Maulana-Azad-Nagar%2F0612PX612-X612-240305213115-W2P3_BZDET&psig=AOvVaw3gAKXhNnuP7xt77X2AQtFy&ust=1764879857283000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCJjEjvqfopEDFQAAAAAdAAAAABAE">
+  <style>
+    :root{--accent:#ff3b30;--dark:#0b0b0b;--muted:#6b7280;--card:#ffffff;--bg:#f6f7fb}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;color:var(--dark);background:var(--bg);-webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,rgba(0,0,0,0.6),rgba(0,0,0,0.35)), url('/mnt/data/GYM.jpg') center/cover no-repeat; color:#fff; padding:28px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    .topbar{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand img{width:64px;height:64px;object-fit:cover;border-radius:8px;border:2px solid rgba(255,255,255,0.25)}
+    .brand h1{font-size:20px;margin:0;letter-spacing:1px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:#fff;text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);padding:8px 12px;border-radius:8px;color:#fff;text-decoration:none;font-weight:700}
+    /* Hero */
+    .hero{display:flex;gap:32px;align-items:center;padding:48px 0}
+    .hero-left{flex:1}
+    .hero-left h2{font-size:36px;margin:0 0 12px}
+    .hero-left p{color:rgba(255,255,255,0.9);margin:0 0 18px}
+    .hero-buttons{display:flex;gap:12px}
+    .btn{background:#fff;color:var(--dark);padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-outline{background:transparent;border:2px solid #fff;color:#fff}
+
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .card{background:rgba(255,255,255,0.06);padding:18px;border-radius:12px;backdrop-filter:blur(6px);max-width:380px;width:100%}
+    .stats{display:flex;gap:12px;justify-content:space-between;margin-top:14px}
+    .stat{flex:1;text-align:center}
+    .stat h3{margin:6px 0 0}
+
+    /* Sections */
+    section{padding:48px 0}
+    h2.section-title{font-size:24px;margin:0 0 18px}
+    .grid{display:grid;gap:18px}
+
+    /* Features */
+    .features{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .feature-card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(11,11,11,0.06)}
+
+    /* Trainers */
+    .trainers{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .trainer{background:var(--card);padding:16px;border-radius:12px;text-align:center}
+    .trainer img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+
+    /* Schedule */
+    .schedule{background:linear-gradient(180deg,#fff,#f4f6fb);padding:18px;border-radius:12px}
+    .schedule table{width:100%;border-collapse:collapse}
+    .schedule th,.schedule td{padding:10px;border-bottom:1px solid #e6e9ef;text-align:left}
+
+    /* Pricing */
+    .pricing{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .plan{background:var(--card);padding:20px;border-radius:12px;border:1px solid #eef2f6}
+    .plan h3{margin-top:0}
+    .price{font-size:28px;color:var(--accent);margin:12px 0}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form{background:var(--card);padding:18px;border-radius:12px}
+    input,textarea,select{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-top:8px}
+    button[type=submit]{background:var(--accent);color:#fff;padding:10px 14px;border:none;border-radius:8px;font-weight:700}
+
+    footer{padding:20px 0;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{flex-direction:column;text-align:center}
+      nav{display:none}
+      .mobile-nav{display:flex}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:600px){.brand img{width:52px;height:52px}.hero-left h2{font-size:28px}}
+
+    /* Utility */
+    .center{display:flex;align-items:center;justify-content:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">
+          <img src="/mnt/data/GYM.jpg" alt="GYM FREAK logo">
+          <div>
+            <h1>GYM FREAK</h1>
+            <div style="font-size:12px;color:rgba(255,255,255,0.85)">Fitness • Strength • Wellness</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="#contact">Join Now</a>
+        </nav>
+        <div class="mobile-nav">
+          <a class="cta" id="mobileToggle" href="javascript:void(0)">Menu</a>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="hero-left">
+          <h2>Welcome to <span style="color:var(--accent)">GYM FREAK</span> — where strength meets discipline.</h2>
+          <p>We help you transform your body and mind with structured training plans, certified trainers, and a motivating community. From beginners to athletes — we've got a plan for you.</p>
+          <div class="hero-buttons">
+            <a class="btn" href="#pricing">View Plans</a>
+            <a class="btn btn-outline" href="#services">Explore Services</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <div style="font-size:22px;font-weight:800">150+</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.9)">Active Members</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:22px;font-weight:800">12</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.9)">Certified Trainers</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:22px;font-weight:800">30+</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.9)">Weekly Classes</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="card">
+            <h3 style="margin:0 0 6px;color:#fff">Get a Free Trial</h3>
+            <p style="color:rgba(255,255,255,0.9);margin:0 0 12px">Sign up for a free 3-day trial and try any class or equipment.</p>
+            <form id="trialForm">
+              <input type="text" id="tname" placeholder="Your name" required>
+              <input type="email" id="temail" placeholder="Email" required style="margin-top:8px">
+              <button class="btn" style="margin-top:10px">Claim Trial</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2 class="section-title">About GYM FREAK</h2>
+      <p>GYM FREAK is a premium fitness center focused on results. We combine expert coaching, modern equipment, and a supportive community to help members reach their fitness goals. Our facility includes free weights, cardio machines, functional training zones, and group classes.</p>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">Services</h2>
+      <div class="grid features">
+        <div class="feature-card">
+          <h3>Personal Training</h3>
+          <p>1:1 coaching with certified trainers focused on personalized progress and safety.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Group Classes</h3>
+          <p>High-energy classes: HIIT, Strength, Yoga, Zumba and Functional Training.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Nutrition Guidance</h3>
+          <p>Meal plans and nutrition consultations to complement your training.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Online Coaching</h3>
+          <p>Can't make it in person? Get customized plans and video check-ins online.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="trainers">
+      <h2 class="section-title">Our Trainers</h2>
+      <div class="grid trainers">
+        <div class="trainer">
+          <img src="https://venketfitness.com/assets/VEN06242-min-2048x1365-CZSgI9qf.jpg" alt="trainer1">
+          <h4>Rohit Sharma</h4>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Strength & Conditioning Coach</p>
+          <p style="font-size:14px">10+ years experience helping athletes and beginners build power and mobility.</p>
+        </div>
+        <div class="trainer">
+          <img src="https://www.uslanguageservices.com/wp-content/uploads/how-to-work-in-the-us-as-a-foreign-educated-personal-trainer.jpg" alt="trainer2">
+          <h4>Asha Mehta</h4>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Certified Yoga & Recovery Trainer</p>
+          <p style="font-size:14px">Focuses on flexibility, breathing, and injury prevention.</p>
+        </div>
+        <div class="trainer">
+          <img src="https://content.jdmagicbox.com/comp/mathura/f9/9999px565.x565.220513173948.f7f9/catalogue/-55vnxya50e.jpg" alt="trainer3">
+          <h4>Vikram Rao</h4>
+          <p style="color:var(--muted);font-size:14px;margin:6px 0">Functional Training Specialist</p>
+          <p style="font-size:14px">Designs sport-specific programs and functional strength routines.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2 class="section-title">Weekly Schedule</h2>
+      <div class="schedule">
+        <table>
+          <thead>
+            <tr><th>Day</th><th>Class</th><th>Time</th><th>Trainer</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>HIIT</td><td>6:30 AM</td><td>Rohit</td></tr>
+            <tr><td>Tuesday</td><td>Strength</td><td>7:00 PM</td><td>Vikram</td></tr>
+            <tr><td>Wednesday</td><td>Yoga</td><td>8:00 AM</td><td>Asha</td></tr>
+            <tr><td>Thursday</td><td>Functional</td><td>6:30 PM</td><td>Vikram</td></tr>
+            <tr><td>Friday</td><td>Cardio Blast</td><td>7:00 AM</td><td>Rohit</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2 class="section-title">Membership Plans</h2>
+      <div class="grid pricing">
+        <div class="plan">
+          <h3>Basic</h3>
+          <div class="price">₹999 / mo</div>
+          <p>Gym access, locker, and standard equipment use.</p>
+          <ul>
+            <li>Unlimited gym access</li>
+            <li>1 complimentary trainer consultation</li>
+          </ul>
+          <a class="btn" href="#contact">Join Basic</a>
+        </div>
+        <div class="plan">
+          <h3>Pro</h3>
+          <div class="price">₹1999 / mo</div>
+          <p>Includes group classes and priority bookings.</p>
+          <ul>
+            <li>All Basic features</li>
+            <li>Group classes access</li>
+            <li>2 personal training sessions</li>
+          </ul>
+          <a class="btn" href="#contact">Join Pro</a>
+        </div>
+        <div class="plan">
+          <h3>Elite</h3>
+          <div class="price">₹3499 / mo</div>
+          <p>Full access + nutrition and 1:1 coaching.</p>
+          <ul>
+            <li>All Pro features</li>
+            <li>Weekly 1:1 coaching</li>
+            <li>Nutrition plan</li>
+          </ul>
+          <a class="btn" href="#contact">Join Elite</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact & Location</h2>
+      <div class="contact">
+        <div>
+          <h3>Get in touch</h3>
+          <p>Have questions or want to book a tour? Send us a message or visit our gym at the address below.</p>
+          <p><strong>Address:</strong> 123 Fitness Street, Sector 5, CityName</p>
+          <p><strong>Phone:</strong> +91 98765 43210</p>
+          <p><strong>Email:</strong> hello@gymfreak.example</p>
+          <div style="margin-top:12px;background:var(--card);padding:12px;border-radius:8px">
+            <h4 style="margin:6px 0">Opening Hours</h4>
+            <p style="margin:0">Mon–Sat: 5:00 AM – 10:00 PM<br>Sun: 7:00 AM – 8:00 PM</p>
+          </div>
+        </div>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <strong>GYM FREAK</strong> — Built with ❤️ by Shivanshu. Follow us on social for tips & updates.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle (simple)
+    const mobileToggle = document.getElementById('mobileToggle');
+    const nav = document.querySelector('nav');
+    mobileToggle && mobileToggle.addEventListener('click', ()=>{
+      if(nav.style.display === 'flex') nav.style.display = 'none';
+      else nav.style.display = 'flex';
+    });
+
+    // Handle trial form submission (demo behaviour)
+    document.getElementById('trialForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('tname').value.trim();
+      const email = document.getElementById('temail').value.trim();
+      if(!name || !email){alert('Please enter name and email');return}
+      alert('Thanks '+name+"! Your 3-day trial request has been received. We'll contact you at " + email);
+      this.reset();
+    });
+
+    // Contact form demo submit
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      if(!name || !email || !msg){alert('Please complete all fields');return}
+      alert('Thanks '+name+"! Your message has been sent. We'll reply to " + email);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
